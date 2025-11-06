@@ -1,0 +1,1 @@
+export const eulerNumber = 2.71828;
